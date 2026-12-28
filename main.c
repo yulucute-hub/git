@@ -16,15 +16,19 @@ int main(){
     printf("entry A and B");
     scanf("%s", &num1.num);
     scanf("%s", &num2.num);
-    char out[1024];
+    char out[1024]={0};
     switch (mode){
         case 1:
+        bignum_add(num1, num2, out);
         break;
         case 2:
+        bignum_minus(num1, num2, out);
         break;
         case 3:
+        bignum_multiply(num1, num2, out);
         break;
         case 4:
+        bignum_divide(num1, num2, out);
         break;
         default:
         return 0;
