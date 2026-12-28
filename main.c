@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "calculate.h"
+#include <string.h>
 
 typedef struct 
 {
@@ -15,7 +16,9 @@ int main(){
     scanf("%d", &mode);
     printf("entry A and B");
     scanf("%s", &num1.num);
+    num1.len = strlen(&num1.num);
     scanf("%s", &num2.num);
+    num2.len = strlen(&num2.num);
     char out[1024]={0};
     switch (mode){
         case 1:
